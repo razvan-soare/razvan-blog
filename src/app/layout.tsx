@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { ThemeProvider } from '@/lib/ThemeContext';
 import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 import ReportIssue from '@/components/ReportIssue';
 import ViewTransitionOnBack from '@/components/ViewTransitionOnBack';
 import AnalyticsProvider from '@/components/AnalyticsProvider';
@@ -92,6 +93,7 @@ export default function RootLayout({
             <main className="layout">
               {children}
             </main>
+            <Footer />
             <ReportIssue />
           </AnalyticsProvider>
         </ThemeProvider>
